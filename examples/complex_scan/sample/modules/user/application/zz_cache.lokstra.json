@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "files": {
+    "user_service.go": {
+      "filename": "user_service.go",
+      "checksum": "dfbad0adb9a1ca546cdc49dc9cf116f9ff446a8fe1065273ee27816c737d0c2e",
+      "annotations": 9,
+      "last_scan": "2025-11-10T15:05:53.7043001+07:00",
+      "generated": [
+        "zz_generated.lokstra.go"
+      ]
+    }
+  },
+  "updated_at": "2025-11-10T15:20:36.8003341+07:00"
+}
